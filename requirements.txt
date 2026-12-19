@@ -1,0 +1,8 @@
+
+streamlit
+pymongo
+psycopg2-binary
+requests
+pandas
+google-api-python-client
+streamlit-lottie
